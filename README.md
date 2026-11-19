@@ -13,7 +13,7 @@
 | [Prolix (8)](#prolix) | [Roon (1)](#roon) |
 | [Ryah (1)](#ryah) | placeholder |
 | [SCA255 (1)](#sca255) | [Sereya (1)](#sereya) |
-| [Shiru (1)](#shiru) | [Stem4000 (2)](#stem4000) |
+| [Shiru (2)](#shiru) | [Stem4000 (2)](#stem4000) |
 | [Steven (7)](#steven) | [Targen (1)](#targen) |
 |[The Liquor <br>Priest (1 soon??)](#the-liquor-priest) | [Vishous (1)](#vishous) |
 | [Your Assigned <br>Lummate (4)](#your-assigned-lummate) | [Yuli (2)](#yuli) |
@@ -167,6 +167,7 @@
 |  |  |
 | :---: | :--- |
 | **[LumiLens](https://github.com/shirunick/lumilens)** | Ari can pitch cards, search your library, and run Tinder swipes. |
+| **[Shirustore](https://github.com/shirunick/lumi-shirustore) | Discover, hunt, and import Datacat cards in Lumiverse. |
 ## Stem4000
 |  |  |
 | :---: | :--- |
